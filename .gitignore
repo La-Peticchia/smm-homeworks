@@ -1,0 +1,15 @@
+# datasets: not redistributed, see README
+*.csv
+*.zip
+
+# local backup of the notebook before the fixes
+backup/
+
+# python / jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# local assistant instructions
+CLAUDE.md
+.claude/
